@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-forecasting-lab"
+version = "0.1.0"
+description = "Hybrid ML + deep-learning forecasting from scratch: GBDT, LSTM, PatchTST, N-BEATS, DeepAR, TFT-lite, stacking, conformal intervals. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI" }]
+keywords = ["forecasting", "time-series", "lstm", "transformer", "patchtst", "n-beats", "deepar", "tft", "gradient-boosting", "conformal-prediction"]
+
+[project.scripts]
+hybrid-forecast = "hybrid_forecasting.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
