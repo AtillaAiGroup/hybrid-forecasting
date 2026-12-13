@@ -1,5 +1,7 @@
 # Hybrid Forecasting Lab — ML + Deep Learning, From Scratch
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AtillaAiGroup/hybrid-forecasting/blob/main/notebooks/hybrid_forecasting_colab.ipynb)
+
 ![Measured results](docs/assets/results.svg)
 
 ![Architecture](docs/assets/architecture.svg)
