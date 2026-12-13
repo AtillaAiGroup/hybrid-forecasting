@@ -1,5 +1,10 @@
 # Hybrid Forecasting Lab — ML + Deep Learning, From Scratch
 
+![Measured results](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+
 **Seven forecasting models, one stacking ensemble, conformal intervals —
 zero dependencies, pure Python.** Every gradient is computed by code in this
 repo: a mini reverse-mode autograd engine trains the Transformer, N-BEATS,
