@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
+<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Hybrid forecasting — measured MASE</text>
+<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Synthetic trend_seasonal · 365 points · validation 73 points · lower is better</text>
+<line x1="300.0" y1="127" x2="300.0" y2="511" stroke="#E5E7EB"/><text x="300.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.000</text>
+<line x1="448.0" y1="127" x2="448.0" y2="511" stroke="#E5E7EB"/><text x="448.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.144</text>
+<line x1="596.0" y1="127" x2="596.0" y2="511" stroke="#E5E7EB"/><text x="596.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.288</text>
+<line x1="744.0" y1="127" x2="744.0" y2="511" stroke="#E5E7EB"/><text x="744.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.432</text>
+<line x1="892.0" y1="127" x2="892.0" y2="511" stroke="#E5E7EB"/><text x="892.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.576</text>
+<line x1="1040.0" y1="127" x2="1040.0" y2="511" stroke="#E5E7EB"/><text x="1040.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.720</text>
+<text x="282" y="169" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">GBDT</text>
+<rect x="300.0" y="145" width="576.6" height="30" rx="7" fill="#FDBA74"/>
+<text x="886.6" y="167" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.561</text>
+<text x="282" y="217" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Ridge</text>
+<rect x="300.0" y="193" width="286.8" height="30" rx="7" fill="#FDBA74"/>
+<text x="596.8" y="215" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.279</text>
+<text x="282" y="265" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">LSTM</text>
+<rect x="300.0" y="241" width="522.1" height="30" rx="7" fill="#FDBA74"/>
+<text x="832.1" y="263" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.508</text>
+<text x="282" y="313" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">PatchTST-lite</text>
+<rect x="300.0" y="289" width="394.7" height="30" rx="7" fill="#FDBA74"/>
+<text x="704.7" y="311" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.384</text>
+<text x="282" y="361" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">N-BEATS</text>
+<rect x="300.0" y="337" width="435.8" height="30" rx="7" fill="#FDBA74"/>
+<text x="745.8" y="359" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.424</text>
+<text x="282" y="409" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DeepAR-lite</text>
+<rect x="300.0" y="385" width="411.1" height="30" rx="7" fill="#FDBA74"/>
+<text x="721.1" y="407" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.400</text>
+<text x="282" y="457" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">TFT-lite</text>
+<rect x="300.0" y="433" width="649.6" height="30" rx="7" fill="#D1D5DB"/>
+<text x="959.6" y="455" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.632</text>
+<text x="282" y="505" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Stack (all 7)</text>
+<rect x="300.0" y="481" width="246.7" height="30" rx="7" fill="#EA580C"/>
+<text x="556.7" y="503" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.240</text><rect x="56" y="545" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="583" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Stack wins: MASE 0.240 · MAE 1.829 · MAPE 1.48%</text><text x="600" y="613" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Conformal band (α=0.10): coverage 0.918 · mean width 7.64</text>
+<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
+<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+</svg>
