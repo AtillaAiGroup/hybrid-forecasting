@@ -1,38 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
-<rect width="1200" height="675" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
-<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Hybrid forecasting — measured MASE</text>
-<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Synthetic trend_seasonal · 365 points · validation 73 points · lower is better</text>
-<line x1="300.0" y1="127" x2="300.0" y2="511" stroke="#E5E7EB"/><text x="300.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.000</text>
-<line x1="448.0" y1="127" x2="448.0" y2="511" stroke="#E5E7EB"/><text x="448.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.144</text>
-<line x1="596.0" y1="127" x2="596.0" y2="511" stroke="#E5E7EB"/><text x="596.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.288</text>
-<line x1="744.0" y1="127" x2="744.0" y2="511" stroke="#E5E7EB"/><text x="744.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.432</text>
-<line x1="892.0" y1="127" x2="892.0" y2="511" stroke="#E5E7EB"/><text x="892.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.576</text>
-<line x1="1040.0" y1="127" x2="1040.0" y2="511" stroke="#E5E7EB"/><text x="1040.0" y="537" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.720</text>
-<text x="282" y="169" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">GBDT</text>
-<rect x="300.0" y="145" width="576.6" height="30" rx="7" fill="#FDBA74"/>
-<text x="886.6" y="167" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.561</text>
-<text x="282" y="217" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Ridge</text>
-<rect x="300.0" y="193" width="286.8" height="30" rx="7" fill="#FDBA74"/>
-<text x="596.8" y="215" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.279</text>
-<text x="282" y="265" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">LSTM</text>
-<rect x="300.0" y="241" width="522.1" height="30" rx="7" fill="#FDBA74"/>
-<text x="832.1" y="263" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.508</text>
-<text x="282" y="313" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">PatchTST-lite</text>
-<rect x="300.0" y="289" width="394.7" height="30" rx="7" fill="#FDBA74"/>
-<text x="704.7" y="311" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.384</text>
-<text x="282" y="361" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">N-BEATS</text>
-<rect x="300.0" y="337" width="435.8" height="30" rx="7" fill="#FDBA74"/>
-<text x="745.8" y="359" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.424</text>
-<text x="282" y="409" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DeepAR-lite</text>
-<rect x="300.0" y="385" width="411.1" height="30" rx="7" fill="#FDBA74"/>
-<text x="721.1" y="407" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.400</text>
-<text x="282" y="457" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">TFT-lite</text>
-<rect x="300.0" y="433" width="649.6" height="30" rx="7" fill="#D1D5DB"/>
-<text x="959.6" y="455" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.632</text>
-<text x="282" y="505" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Stack (all 7)</text>
-<rect x="300.0" y="481" width="246.7" height="30" rx="7" fill="#EA580C"/>
-<text x="556.7" y="503" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.240</text><rect x="56" y="545" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="583" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Stack wins: MASE 0.240 · MAE 1.829 · MAPE 1.48%</text><text x="600" y="613" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Conformal band (α=0.10): coverage 0.918 · mean width 7.64</text>
-<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
-<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" font-family="Georgia, 'Times New Roman', Times, serif">
+<rect width="980" height="540" fill="#ffffff"/>
+<text x="38" y="32" font-size="16" font-weight="bold" fill="#22282e">(a)</text>
+<text x="72" y="32" font-size="15" fill="#22282e">Validation fit: stack forecast vs. observed</text>
+<line x1="72" y1="388.0" x2="572" y2="388.0" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="64" y="392.0" font-size="11.5" fill="#46525e" text-anchor="end">90</text>
+<line x1="72" y1="293.7" x2="572" y2="293.7" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="64" y="297.7" font-size="11.5" fill="#46525e" text-anchor="end">110</text>
+<line x1="72" y1="199.4" x2="572" y2="199.4" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="64" y="203.4" font-size="11.5" fill="#46525e" text-anchor="end">130</text>
+<line x1="72" y1="105.1" x2="572" y2="105.1" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="64" y="109.1" font-size="11.5" fill="#46525e" text-anchor="end">150</text>
+<polygon points="269.5,291.2 273.7,299.5 277.9,255.5 282.1,180.2 286.3,144.0 290.5,151.1 294.7,194.1 298.9,235.4 303.1,238.9 307.3,186.7 311.5,130.1 315.7,95.2 319.9,117.1 324.1,168.6 328.3,227.0 332.5,242.5 336.7,199.6 340.9,148.5 345.1,137.3 349.3,158.1 353.5,231.9 357.7,283.1 361.9,287.9 366.1,258.4 370.3,213.9 374.5,184.7 378.7,186.4 382.9,237.8 387.1,287.8 391.3,287.7 395.5,264.3 399.7,185.5 403.9,151.3 408.1,146.7 412.3,188.4 416.5,244.3 420.7,240.4 424.9,196.0 429.1,143.4 433.3,100.0 437.5,118.0 441.7,155.1 445.9,215.1 450.2,225.3 454.4,189.7 458.6,138.5 462.8,105.2 467.0,129.1 471.2,200.0 475.4,250.3 479.6,268.7 483.8,234.4 488.0,182.5 492.2,155.8 496.4,165.1 500.6,233.6 504.8,285.7 509.0,299.5 513.2,262.7 517.4,180.7 521.6,150.4 525.8,155.5 530.0,207.2 534.2,257.1 538.4,255.2 542.6,198.3 546.8,134.4 551.0,93.5 555.2,106.0 559.4,151.2 563.6,213.8 567.8,220.0 572.0,176.1 572.0,212.1 567.8,256.0 563.6,249.8 559.4,187.2 555.2,142.0 551.0,129.5 546.8,170.5 542.6,234.3 538.4,291.2 534.2,293.2 530.0,243.2 525.8,191.5 521.6,186.4 517.4,216.7 513.2,298.8 509.0,335.5 504.8,321.8 500.6,269.6 496.4,201.1 492.2,191.8 488.0,218.5 483.8,270.4 479.6,304.7 475.4,286.3 471.2,236.0 467.0,165.1 462.8,141.2 458.6,174.5 454.4,225.7 450.2,261.4 445.9,251.1 441.7,191.2 437.5,154.0 433.3,136.0 429.1,179.4 424.9,232.1 420.7,276.4 416.5,280.3 412.3,224.4 408.1,182.7 403.9,187.3 399.7,221.5 395.5,300.3 391.3,323.7 387.1,323.8 382.9,273.8 378.7,222.4 374.5,220.7 370.3,249.9 366.1,294.4 361.9,323.9 357.7,319.2 353.5,267.9 349.3,194.1 345.1,173.4 340.9,184.6 336.7,235.7 332.5,278.5 328.3,263.0 324.1,204.6 319.9,153.1 315.7,131.3 311.5,166.1 307.3,222.7 303.1,274.9 298.9,271.4 294.7,230.2 290.5,187.1 286.3,180.0 282.1,216.2 277.9,291.6 273.7,335.5 269.5,327.3" fill="#2e6f6a" fill-opacity="0.13" stroke="none"/>
+<polyline points="72.0,216.6 76.2,170.1 80.4,138.1 84.6,175.5 88.8,246.2 93.0,306.5 97.2,301.6 101.4,266.1 105.6,219.2 109.8,169.4 114.0,217.8 118.2,280.0 122.4,336.7 126.6,350.6 130.8,286.1 135.0,224.5 139.2,216.0 143.4,229.7 147.6,270.6 151.8,306.4 156.0,322.0 160.2,285.6 164.4,219.4 168.6,162.5 172.8,168.7 177.0,211.8 181.2,265.1 185.4,275.3 189.6,241.7 193.8,164.2 198.1,127.7 202.3,142.7 206.5,202.9 210.7,268.5 214.9,271.3 219.1,247.7 223.3,205.8 227.5,184.4 231.7,213.1 235.9,291.4 240.1,331.0 244.3,335.5 248.5,299.9 252.7,246.5 256.9,205.5 261.1,206.7 265.3,268.5 269.5,321.4" fill="none" stroke="#7a8794" stroke-width="1.3"/>
+<polyline points="269.5,321.4 273.7,324.6 277.9,270.8 282.1,212.9 286.3,164.8 290.5,170.9 294.7,199.8 298.9,244.2 303.1,244.0 307.3,213.3 311.5,143.5 315.7,124.7 319.9,135.8 324.1,189.6 328.3,253.3 332.5,242.5 336.7,212.7 340.9,186.7 345.1,149.1 349.3,181.2 353.5,243.2 357.7,296.1 361.9,308.7 366.1,295.3 370.3,240.5 374.5,193.4 378.7,202.6 382.9,248.0 387.1,293.1 391.3,330.8 395.5,268.7 399.7,222.8 403.9,156.8 408.1,171.0 412.3,232.1 416.5,248.4 420.7,250.6 424.9,226.2 429.1,148.9 433.3,117.7 437.5,127.7 441.7,185.2 445.9,219.3 450.2,248.6 454.4,201.2 458.6,130.2 462.8,124.1 467.0,148.0 471.2,211.2 475.4,278.0 479.6,283.3 483.8,251.1 488.0,209.8 492.2,162.3 496.4,187.9 500.6,256.2 504.8,315.2 509.0,325.1 513.2,262.9 517.4,206.4 521.6,165.6 525.8,182.8 530.0,224.5 534.2,270.6 538.4,261.3 542.6,216.8 546.8,142.0 551.0,101.5 555.2,121.5 559.4,181.6 563.6,232.3 567.8,236.7 572.0,197.0" fill="none" stroke="#22282e" stroke-width="1.6"/>
+<polyline points="269.5,309.3 273.7,317.5 277.9,273.5 282.1,198.2 286.3,162.0 290.5,169.1 294.7,212.1 298.9,253.4 303.1,256.9 307.3,204.7 311.5,148.1 315.7,113.3 319.9,135.1 324.1,186.6 328.3,245.0 332.5,260.5 336.7,217.7 340.9,166.5 345.1,155.3 349.3,176.1 353.5,249.9 357.7,301.2 361.9,305.9 366.1,276.4 370.3,231.9 374.5,202.7 378.7,204.4 382.9,255.8 387.1,305.8 391.3,305.7 395.5,282.3 399.7,203.5 403.9,169.3 408.1,164.7 412.3,206.4 416.5,262.3 420.7,258.4 424.9,214.1 429.1,161.4 433.3,118.0 437.5,136.0 441.7,173.2 445.9,233.1 450.2,243.3 454.4,207.7 458.6,156.5 462.8,123.2 467.0,147.1 471.2,218.0 475.4,268.3 479.6,286.7 483.8,252.4 488.0,200.5 492.2,173.8 496.4,183.1 500.6,251.6 504.8,303.7 509.0,317.5 513.2,280.8 517.4,198.7 521.6,168.4 525.8,173.5 530.0,225.2 534.2,275.2 538.4,273.2 542.6,216.3 546.8,152.4 551.0,111.5 555.2,124.0 559.4,169.2 563.6,231.8 567.8,238.0 572.0,194.1" fill="none" stroke="#2e6f6a" stroke-width="1.8"/>
+<line x1="269.5" y1="58" x2="269.5" y2="388" stroke="#b3543a" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="263.5" y="72" font-size="11" font-style="italic" fill="#b3543a" text-anchor="end">train | validation</text>
+<line x1="72" y1="388" x2="572" y2="388" stroke="#46525e" stroke-width="0.9"/>
+<line x1="72" y1="58" x2="72" y2="388" stroke="#46525e" stroke-width="0.9"/>
+<line x1="72.0" y1="388" x2="72.0" y2="393" stroke="#46525e" stroke-width="0.9"/>
+<text x="72.0" y="408" font-size="11.5" fill="#46525e" text-anchor="middle">246</text>
+<line x1="303.1" y1="388" x2="303.1" y2="393" stroke="#46525e" stroke-width="0.9"/>
+<text x="303.1" y="408" font-size="11.5" fill="#46525e" text-anchor="middle">301</text>
+<line x1="429.1" y1="388" x2="429.1" y2="393" stroke="#46525e" stroke-width="0.9"/>
+<text x="429.1" y="408" font-size="11.5" fill="#46525e" text-anchor="middle">331</text>
+<line x1="572.0" y1="388" x2="572.0" y2="393" stroke="#46525e" stroke-width="0.9"/>
+<text x="572.0" y="408" font-size="11.5" fill="#46525e" text-anchor="middle">365</text>
+<text x="322" y="430" font-size="12.5" fill="#22282e" text-anchor="middle">time index <tspan font-style="italic">t</tspan> (days)</text>
+<text x="20" y="223" font-size="12.5" fill="#22282e" text-anchor="middle" transform="rotate(-90 20 223)">series value</text>
+<line x1="86" y1="70" x2="112" y2="70" stroke="#22282e" stroke-width="1.8"/>
+<text x="119" y="74" font-size="12" fill="#22282e">observed</text>
+<line x1="86" y1="89" x2="112" y2="89" stroke="#2e6f6a" stroke-width="1.8"/>
+<text x="119" y="93" font-size="12" fill="#22282e">stack forecast</text>
+<line x1="86" y1="108" x2="112" y2="108" stroke="#7a8794" stroke-width="1.8"/>
+<text x="119" y="112" font-size="12" fill="#22282e">training context</text>
+<rect x="86" y="120" width="26" height="9" fill="#2e6f6a" fill-opacity="0.18"/>
+<text x="119" y="131" font-size="12" fill="#22282e">conformal band (α = 0.10)</text>
+<text x="608" y="32" font-size="16" font-weight="bold" fill="#22282e">(b)</text>
+<text x="642" y="32" font-size="15" fill="#22282e">MASE by model (lower is better)</text>
+<line x1="700.0" y1="64" x2="700.0" y2="366" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="700.0" y="386" font-size="11.5" fill="#46525e" text-anchor="middle">0</text>
+<line x1="748.9" y1="64" x2="748.9" y2="366" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="748.9" y="386" font-size="11.5" fill="#46525e" text-anchor="middle">0.25</text>
+<line x1="797.7" y1="64" x2="797.7" y2="366" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="797.7" y="386" font-size="11.5" fill="#46525e" text-anchor="middle">0.5</text>
+<line x1="846.6" y1="64" x2="846.6" y2="366" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="846.6" y="386" font-size="11.5" fill="#46525e" text-anchor="middle">0.75</text>
+<line x1="895.5" y1="64" x2="895.5" y2="366" stroke="#d9dee2" stroke-width="0.7"/>
+<text x="895.5" y="386" font-size="11.5" fill="#46525e" text-anchor="middle">1</text>
+<line x1="895.5" y1="56" x2="895.5" y2="366" stroke="#b3543a" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="895.5" y="50" font-size="11" font-style="italic" fill="#b3543a" text-anchor="middle">seasonal-naïve = 1</text>
+<text x="690" y="94" font-size="12.5" fill="#22282e" text-anchor="end" font-weight="bold">Stack (all 7)</text>
+<line x1="700.0" y1="90" x2="746.9" y2="90" stroke="#b3543a" stroke-width="1.4"/>
+<circle cx="746.9" cy="90" r="4.2" fill="#b3543a"/>
+<text x="756.9" y="94" font-size="12" fill="#22282e" font-weight="bold">0.240</text>
+<text x="690" y="131" font-size="12.5" fill="#22282e" text-anchor="end">Ridge</text>
+<line x1="700.0" y1="127" x2="754.5" y2="127" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="754.5" cy="127" r="4.2" fill="#2e6f6a"/>
+<text x="764.5" y="131" font-size="12" fill="#22282e">0.279</text>
+<text x="690" y="168" font-size="12.5" fill="#22282e" text-anchor="end">PatchTST-lite</text>
+<line x1="700.0" y1="164" x2="775.1" y2="164" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="775.1" cy="164" r="4.2" fill="#2e6f6a"/>
+<text x="785.1" y="168" font-size="12" fill="#22282e">0.384</text>
+<text x="690" y="205" font-size="12.5" fill="#22282e" text-anchor="end">DeepAR-lite</text>
+<line x1="700.0" y1="201" x2="778.2" y2="201" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="778.2" cy="201" r="4.2" fill="#2e6f6a"/>
+<text x="788.2" y="205" font-size="12" fill="#22282e">0.400</text>
+<text x="690" y="242" font-size="12.5" fill="#22282e" text-anchor="end">N-BEATS</text>
+<line x1="700.0" y1="238" x2="782.9" y2="238" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="782.9" cy="238" r="4.2" fill="#2e6f6a"/>
+<text x="792.9" y="242" font-size="12" fill="#22282e">0.424</text>
+<text x="690" y="279" font-size="12.5" fill="#22282e" text-anchor="end">LSTM</text>
+<line x1="700.0" y1="275" x2="799.3" y2="275" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="799.3" cy="275" r="4.2" fill="#2e6f6a"/>
+<text x="809.3" y="279" font-size="12" fill="#22282e">0.508</text>
+<text x="690" y="316" font-size="12.5" fill="#22282e" text-anchor="end">GBDT</text>
+<line x1="700.0" y1="312" x2="809.6" y2="312" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="809.6" cy="312" r="4.2" fill="#2e6f6a"/>
+<text x="819.6" y="316" font-size="12" fill="#22282e">0.561</text>
+<text x="690" y="353" font-size="12.5" fill="#22282e" text-anchor="end">TFT-lite</text>
+<line x1="700.0" y1="349" x2="823.5" y2="349" stroke="#2e6f6a" stroke-width="1.4"/>
+<circle cx="823.5" cy="349" r="4.2" fill="#2e6f6a"/>
+<text x="833.5" y="353" font-size="12" fill="#22282e">0.632</text>
+<line x1="700" y1="64" x2="700" y2="366" stroke="#46525e" stroke-width="0.9"/>
+<text x="808" y="410" font-size="12.5" fill="#22282e" text-anchor="middle">MASE (validation, 73 points)</text>
+<text x="38" y="482" font-size="12" fill="#46525e"><tspan font-weight="bold">Figure 1.</tspan>  (a) Stack forecast on the held-out validation window of the bundled synthetic</text>
+<text x="38" y="499" font-size="12" fill="#46525e"><tspan font-style="italic">trend_seasonal</tspan> series (n = 365, seed 42; bases trained on the first 80%). Shaded band: split-conformal</text>
+<text x="38" y="516" font-size="12" fill="#46525e">interval, α = 0.10, empirical coverage 0.918, mean width 7.64 on the calibration window.  (b) MASE of each</text>
+<text x="38" y="533" font-size="12" fill="#46525e">base model and of the ridge-stacked ensemble; dashed line marks the seasonal-naïve reference (MASE = 1).</text>
 </svg>
